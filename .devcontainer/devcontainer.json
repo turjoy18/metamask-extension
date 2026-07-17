@@ -56,5 +56,5 @@
 
   "runArgs": ["--shm-size=1g"],
 
-  "updateContentCommand": "corepack enable && COREPACK_ENABLE_DOWNLOAD_PROMPT=0 yarn --immutable && echo 'export DISPLAY=:1' >> ~/.bashrc"
+  "updateContentCommand": "echo 'Deferring yarn until Node 24 is installed manually'"
 }
