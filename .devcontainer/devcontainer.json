@@ -48,7 +48,7 @@
     }
   },
 
-  "postAttachCommand": "/usr/local/share/desktop-init.sh && git pull; yarn download-builds",
+  "postAttachCommand": "git pull || true; yarn download-builds || true",
 
   // This is a working Infura key, but it's on the Free Plan and has very limited requests per second
   // If you want to use your own INFURA_PROJECT_ID, follow the instructions in README.md
@@ -56,5 +56,5 @@
 
   "runArgs": ["--shm-size=1g"],
 
-  "updateContentCommand": "sudo .devcontainer/install.sh && corepack enable && COREPACK_ENABLE_DOWNLOAD_PROMPT=0 yarn --immutable && yarn tsx .devcontainer/setup-browsers.ts && echo 'export DISPLAY=:1' >> ~/.bashrc"
+  "updateContentCommand": "corepack enable && COREPACK_ENABLE_DOWNLOAD_PROMPT=0 yarn --immutable && echo 'export DISPLAY=:1' >> ~/.bashrc"
 }
